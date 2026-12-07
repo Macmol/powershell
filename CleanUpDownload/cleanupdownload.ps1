@@ -1,8 +1,7 @@
 ﻿# Download Cleanup
 # Marc Lange 14.03.2023
-# Modified 26.07.2023
 # 21.11.2023 zusätzliche Extensions
-
+# November 2026: Trashbin und weitere Extensions
 
 
 $downdir = [environment]::getfolderpath("Userprofile") + "\Downloads" 
