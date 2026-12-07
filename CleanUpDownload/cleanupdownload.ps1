@@ -2,6 +2,7 @@
 # Marc Lange 14.03.2023
 # 21.11.2023 zusätzliche Extensions
 # November 2026: Trashbin und weitere Extensions
+# 7.12.2026: added stp
 
 
 $downdir = [environment]::getfolderpath("Userprofile") + "\Downloads" 
@@ -54,6 +55,7 @@ $filetypes.add( "stl", "\Archiv\3Dprint" )
 
 #3d
 $filetypes.add( "3mf", "\Archiv\3Dprint" )
+$filetypes.add( "stp", "\Archiv\3Dprint" )
 
 #Termine
 $filetypes.add( "ics", "\Archiv\Termine" )
