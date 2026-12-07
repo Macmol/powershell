@@ -8,7 +8,8 @@ $downdir = [environment]::getfolderpath("Userprofile") + "\Downloads"
 
 
 $filetypes = @{}
-$filetypes.add( "pdf", "\Archiv\PDF" )
+
+#MS
 $filetypes.add( "pptx", "\Archiv\Office\PowerPoint" )
 $filetypes.add( "ppt", "\Archiv\Office\PowerPoint" )
 $filetypes.add( "docx", "\Archiv\Office\Word" )
@@ -17,8 +18,12 @@ $filetypes.add( "doc", "\Archiv\Office\Word" )
 $filetypes.add( "xlsx", "\Archiv\Office\Excel" )
 $filetypes.add( "xls", "\Archiv\Office\Excel" )
 $filetypes.add( "xltx", "\Archiv\Office\Excel" )
+
+#Archiv
 $filetypes.add( "zip", "\Archiv\ZIP" )
 $filetypes.add( "7z", "\Archiv\ZIP" )
+
+#Grafik
 $filetypes.add( "png", "\Archiv\Media" )
 $filetypes.add( "jpg", "\Archiv\Media" )
 $filetypes.add( "jpeg", "\Archiv\Media" )
@@ -28,19 +33,32 @@ $filetypes.add( "webp", "\Archiv\Media" )
 $filetypes.add( "wico", "\Archiv\Media" )
 $filetypes.add( "webm", "\Archiv\Media" )
 $filetypes.add( "tif", "\Archiv\Media" )
-$filetypes.add( "mp4", "\Archiv\Media" )
 $filetypes.add( "gif", "\Archiv\Media" )
+$filetypes.add( "mp4", "\Archiv\Media" )
+
+#PDF
+$filetypes.add( "pdf", "\Archiv\PDF" )
+
+#Sonstiges
 $filetypes.add( "exe", "\Archiv\Sonstiges" )
 $filetypes.add( "csv", "\Archiv\Sonstiges" )
 $filetypes.add( "html", "\Archiv\Sonstiges" )
 $filetypes.add( "htm", "\Archiv\Sonstiges" )
 $filetypes.add( "xml", "\Archiv\Sonstiges" )
 $filetypes.add( "txt", "\Archiv\Sonstiges" )
+
+#Mail
 $filetypes.add( "eml", "\Archiv\EMail" )
 $filetypes.add( "msg", "\Archiv\EMail" )
 $filetypes.add( "stl", "\Archiv\3Dprint" )
+
+#3d
 $filetypes.add( "3mf", "\Archiv\3Dprint" )
+
+#Termine
 $filetypes.add( "ics", "\Archiv\Termine" )
+
+#Trash
 $filetypes.add( "sap", "$Trashbin" )
 
 
